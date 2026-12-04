@@ -20,6 +20,7 @@
 | [0283-move-zeroes](https://github.com/Harishkumar-47/Leetcode/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/Harishkumar-47/Leetcode/tree/master/0322-coin-change) |
 | [0414-third-maximum-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0414-third-maximum-number) |
+| [0496-next-greater-element-i](https://github.com/Harishkumar-47/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0792-binary-search](https://github.com/Harishkumar-47/Leetcode/tree/master/0792-binary-search) |
 | [0841-shortest-distance-to-a-character](https://github.com/Harishkumar-47/Leetcode/tree/master/0841-shortest-distance-to-a-character) |
 | [0967-minimum-falling-path-sum](https://github.com/Harishkumar-47/Leetcode/tree/master/0967-minimum-falling-path-sum) |
@@ -49,6 +50,7 @@
 | [0268-missing-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Harishkumar-47/Leetcode/tree/master/0389-find-the-difference) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Harishkumar-47/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/Harishkumar-47/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Harishkumar-47/Leetcode/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/Harishkumar-47/Leetcode/tree/master/0981-time-based-key-value-store) |
 | [2486-most-frequent-even-element](https://github.com/Harishkumar-47/Leetcode/tree/master/2486-most-frequent-even-element) |
@@ -219,10 +221,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Harishkumar-47/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/Harishkumar-47/Leetcode/tree/master/0496-next-greater-element-i) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harishkumar-47/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Harishkumar-47/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Harishkumar-47/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/Harishkumar-47/Leetcode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
