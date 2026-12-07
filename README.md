@@ -136,6 +136,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/Harishkumar-47/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0268-missing-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Harishkumar-47/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Harishkumar-47/Leetcode/tree/master/1421-find-numbers-with-even-number-of-digits) |
@@ -189,6 +190,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Harishkumar-47/Leetcode/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/Harishkumar-47/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [3914-check-if-any-element-has-prime-frequency](https://github.com/Harishkumar-47/Leetcode/tree/master/3914-check-if-any-element-has-prime-frequency) |
 ## Greedy
@@ -198,6 +200,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Harishkumar-47/Leetcode/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/Harishkumar-47/Leetcode/tree/master/0735-asteroid-collision) |
 | [1920-build-array-from-permutation](https://github.com/Harishkumar-47/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Harishkumar-47/Leetcode/tree/master/1929-concatenation-of-array) |
