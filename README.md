@@ -40,6 +40,7 @@
 | [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Harishkumar-47/Leetcode/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
 | [2876-number-of-employees-who-met-the-target](https://github.com/Harishkumar-47/Leetcode/tree/master/2876-number-of-employees-who-met-the-target) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Harishkumar-47/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3226-minimum-number-game](https://github.com/Harishkumar-47/Leetcode/tree/master/3226-minimum-number-game) |
 | [3242-count-elements-with-maximum-frequency](https://github.com/Harishkumar-47/Leetcode/tree/master/3242-count-elements-with-maximum-frequency) |
 | [3914-check-if-any-element-has-prime-frequency](https://github.com/Harishkumar-47/Leetcode/tree/master/3914-check-if-any-element-has-prime-frequency) |
 ## Hash Table
@@ -70,6 +71,7 @@
 | [0414-third-maximum-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0414-third-maximum-number) |
 | [1019-squares-of-a-sorted-array](https://github.com/Harishkumar-47/Leetcode/tree/master/1019-squares-of-a-sorted-array) |
 | [1200-minimum-absolute-difference](https://github.com/Harishkumar-47/Leetcode/tree/master/1200-minimum-absolute-difference) |
+| [3226-minimum-number-game](https://github.com/Harishkumar-47/Leetcode/tree/master/3226-minimum-number-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -204,6 +206,7 @@
 | [0735-asteroid-collision](https://github.com/Harishkumar-47/Leetcode/tree/master/0735-asteroid-collision) |
 | [1920-build-array-from-permutation](https://github.com/Harishkumar-47/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Harishkumar-47/Leetcode/tree/master/1929-concatenation-of-array) |
+| [3226-minimum-number-game](https://github.com/Harishkumar-47/Leetcode/tree/master/3226-minimum-number-game) |
 ## Design
 |  |
 | ------- |
@@ -238,4 +241,8 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Harishkumar-47/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Harishkumar-47/Leetcode/tree/master/0496-next-greater-element-i) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3226-minimum-number-game](https://github.com/Harishkumar-47/Leetcode/tree/master/3226-minimum-number-game) |
 <!---LeetCode Topics End-->
