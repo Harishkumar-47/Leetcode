@@ -16,6 +16,7 @@
 | [0136-single-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harishkumar-47/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Harishkumar-47/Leetcode/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Harishkumar-47/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Harishkumar-47/Leetcode/tree/master/0283-move-zeroes) |
@@ -121,6 +122,7 @@
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Harishkumar-47/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
 | [0967-minimum-falling-path-sum](https://github.com/Harishkumar-47/Leetcode/tree/master/0967-minimum-falling-path-sum) |
 | [1022-unique-paths-iii](https://github.com/Harishkumar-47/Leetcode/tree/master/1022-unique-paths-iii) |
 | [1791-richest-customer-wealth](https://github.com/Harishkumar-47/Leetcode/tree/master/1791-richest-customer-wealth) |
@@ -219,6 +221,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Harishkumar-47/Leetcode/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
@@ -245,4 +248,12 @@
 |  |
 | ------- |
 | [3226-minimum-number-game](https://github.com/Harishkumar-47/Leetcode/tree/master/3226-minimum-number-game) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
