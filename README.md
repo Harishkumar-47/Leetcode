@@ -221,6 +221,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/Harishkumar-47/Leetcode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Harishkumar-47/Leetcode/tree/master/0322-coin-change) |
 ## Knapsack Problem
@@ -251,9 +252,18 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/Harishkumar-47/Leetcode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Harishkumar-47/Leetcode/tree/master/0200-number-of-islands) |
+## Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/Harishkumar-47/Leetcode/tree/master/0112-path-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/Harishkumar-47/Leetcode/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
