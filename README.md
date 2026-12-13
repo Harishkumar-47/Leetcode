@@ -166,6 +166,7 @@
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Harishkumar-47/Leetcode/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harishkumar-47/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1894-merge-strings-alternately](https://github.com/Harishkumar-47/Leetcode/tree/master/1894-merge-strings-alternately) |
+| [1954-replace-all-digits-with-characters](https://github.com/Harishkumar-47/Leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/Harishkumar-47/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Harishkumar-47/Leetcode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 | [3280-convert-date-to-binary](https://github.com/Harishkumar-47/Leetcode/tree/master/3280-convert-date-to-binary) |
