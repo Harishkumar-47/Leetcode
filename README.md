@@ -24,6 +24,7 @@
 | [0322-coin-change](https://github.com/Harishkumar-47/Leetcode/tree/master/0322-coin-change) |
 | [0414-third-maximum-number](https://github.com/Harishkumar-47/Leetcode/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/Harishkumar-47/Leetcode/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Harishkumar-47/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Harishkumar-47/Leetcode/tree/master/0735-asteroid-collision) |
 | [0792-binary-search](https://github.com/Harishkumar-47/Leetcode/tree/master/0792-binary-search) |
 | [0841-shortest-distance-to-a-character](https://github.com/Harishkumar-47/Leetcode/tree/master/0841-shortest-distance-to-a-character) |
@@ -212,6 +213,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Harishkumar-47/Leetcode/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/Harishkumar-47/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Harishkumar-47/Leetcode/tree/master/0735-asteroid-collision) |
 | [1920-build-array-from-permutation](https://github.com/Harishkumar-47/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Harishkumar-47/Leetcode/tree/master/1929-concatenation-of-array) |
@@ -244,6 +246,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Harishkumar-47/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Harishkumar-47/Leetcode/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Harishkumar-47/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Harishkumar-47/Leetcode/tree/master/0735-asteroid-collision) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harishkumar-47/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Harishkumar-47/Leetcode/tree/master/2000-reverse-prefix-of-word) |
