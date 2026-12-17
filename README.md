@@ -163,6 +163,7 @@
 | [0344-reverse-string](https://github.com/Harishkumar-47/Leetcode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Harishkumar-47/Leetcode/tree/master/0389-find-the-difference) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Harishkumar-47/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/Harishkumar-47/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0567-permutation-in-string](https://github.com/Harishkumar-47/Leetcode/tree/master/0567-permutation-in-string) |
 | [0841-shortest-distance-to-a-character](https://github.com/Harishkumar-47/Leetcode/tree/master/0841-shortest-distance-to-a-character) |
 | [0953-reverse-only-letters](https://github.com/Harishkumar-47/Leetcode/tree/master/0953-reverse-only-letters) |
@@ -276,4 +277,16 @@
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Harishkumar-47/Leetcode/tree/master/0112-path-sum) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Harishkumar-47/Leetcode/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Harishkumar-47/Leetcode/tree/master/0459-repeated-substring-pattern) |
+## KnuthâMorrisâPratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Harishkumar-47/Leetcode/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
