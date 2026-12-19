@@ -287,7 +287,7 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Harishkumar-47/Leetcode/tree/master/0459-repeated-substring-pattern) |
-## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
+## KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Harishkumar-47/Leetcode/tree/master/0459-repeated-substring-pattern) |
